@@ -1,0 +1,6 @@
+{
+  "name": "JOYFARMA",
+  "description": "Farmácia 24 Horas na Rotunda do Camama, Luanda, Angola. Medicamentos, saúde e bem-estar sempre disponíveis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

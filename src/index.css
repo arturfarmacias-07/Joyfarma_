@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #F4F7F9;
+    color: #0F172A;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+/* Custom Leaflet styling to match clean Rotunda do Camama map aesthetic */
+.joyfarma-leaflet-container {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #EBE8DC;
+}
+
+.joyfarma-leaflet-container .leaflet-control-zoom {
+  border: 1px solid #CBD5E1 !important;
+  border-radius: 6px !important;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.1) !important;
+  overflow: hidden;
+  margin-top: 12px !important;
+  margin-right: 12px !important;
+}
+
+.joyfarma-leaflet-container .leaflet-control-zoom a {
+  width: 30px !important;
+  height: 30px !important;
+  line-height: 30px !important;
+  color: #0F172A !important;
+  font-weight: 700 !important;
+  font-size: 16px !important;
+  background-color: #FFFFFF !important;
+  border-bottom-color: #E2E8F0 !important;
+}
+
+.joyfarma-leaflet-container .leaflet-control-zoom a:hover {
+  background-color: #F8FAFC !important;
+}
+
+.joyfarma-leaflet-container .leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.88) !important;
+  font-size: 10px !important;
+  color: #334155 !important;
+  padding: 2px 6px !important;
+}
+
+.joyfarma-pin-tooltip {
+  background: #FFFFFF !important;
+  border: 1px solid #E2E8F0 !important;
+  border-radius: 4px !important;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12) !important;
+  color: #0F172A !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  padding: 3px 8px !important;
+  white-space: nowrap !important;
+}
+
+.joyfarma-pin-tooltip::before {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

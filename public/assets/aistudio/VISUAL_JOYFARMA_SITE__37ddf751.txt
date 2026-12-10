@@ -1,0 +1,183 @@
+PROMPT MASTER CONSOLIDADO — JOYFARMA
+ORGANIZAÇÃO DO CATÁLOGO EM 16 CATEGORIAS + REFINAMENTO VISUAL CIRÚRGICO
+
+INSTRUÇÃO GERAL
+Analisa o projeto atual da JOYFARMA antes de executar qualquer alteração. Trabalha exclusivamente sobre a loja existente. Preserva os produtos, conteúdos, páginas, identidade visual e funcionalidades que já existem, realizando apenas as duas tarefas autorizadas neste documento:
+1. Organizar o catálogo de produtos nas 16 categorias indicadas.
+2. Refinar a apresentação visual existente, exclusivamente através de espaçamentos, alinhamentos, proporções, enquadramento e tratamento das formas geométricas.
+
+Não reconstruas o site, não cries uma loja nova e não substituas o projeto atual.
+
+======================================================================
+PARTE I — ORGANIZAÇÃO DO CATÁLOGO EM EXATAMENTE 16 CATEGORIAS
+======================================================================
+
+OBJETIVO
+Organiza todos os produtos existentes na loja JOYFARMA em exatamente 16 categorias principais, respeitando rigorosamente os nomes e a ordem abaixo.
+
+CATEGORIAS PRINCIPAIS — NÃO ALTERAR A GRAFIA NEM A ORDEM
+
+1. VITAMINAS
+2. AFTAMICOS
+3. ANTI CONCEPCIONAIS
+4. ANTI DIABETICOS
+5. ANTI TUSSICOS
+6. ANTIBIOTICOS
+7. AREA SEXUAL
+8. BRINQUEDOS
+9. DENTARIOS
+10. GASTRITE HIGIENE FEMININA
+11. INJETAVAL
+12. INTIMO FEMININO
+13. HIPERTENSOS
+14. LEITES INFANTIS
+15. POMADA
+16. SUPLEMENTOS
+
+REGRAS OBRIGATÓRIAS DE CLASSIFICAÇÃO
+
+- Devem existir exatamente estas 16 categorias principais.
+- Não inventar categorias principais adicionais.
+- Não juntar, dividir, renomear ou eliminar nenhuma das 16 categorias.
+- Analisar todos os produtos que já existem no catálogo antes de os organizar.
+- Todos os produtos existentes devem ficar organizados numa categoria principal coerente.
+- Cada produto deve pertencer a apenas uma categoria principal. Não duplicar o mesmo produto em várias categorias.
+- Não esquecer, eliminar ou substituir produtos existentes.
+- Classificar cada produto de acordo com a sua finalidade e natureza, utilizando os dados reais disponíveis no próprio produto.
+- Não inventar produtos, nomes, referências, preços, descrições, características ou informações.
+- Não alterar os nomes originais dos produtos.
+- Não criar produtos fictícios para preencher categorias.
+- Não eliminar produtos apenas por não ser imediatamente evidente a sua categoria; analisar os dados disponíveis e preservar o produto.
+- Quando a classificação de um produto não puder ser determinada com segurança, não inventar uma classificação: manter o produto preservado e assinalar a necessidade de validação no relatório final.
+
+SUBCATEGORIAS
+
+- Criar subcategorias apenas quando forem úteis para organizar melhor os produtos dentro das 16 categorias principais.
+- As subcategorias devem ser coerentes com a categoria principal e com os produtos realmente existentes.
+- Preservar, sempre que possível, as categorias e subdivisões já existentes na página de apresentação da loja, integrando-as como subcategorias coerentes.
+- Não transformar subcategorias em novas categorias principais.
+- Não criar subcategorias sem produtos reais que as justifiquem.
+- Evitar subdivisões excessivas e desnecessárias.
+
+APRESENTAÇÃO DOS PRODUTOS
+
+- Apresentar os produtos de forma organizada, clara e profissional.
+- Nas listagens de organização, utilizar apenas o nome do produto, sem acrescentar descrições ou informações inventadas.
+- Preservar as imagens e os dados originais associados a cada produto.
+- Não alterar preços, referências, quantidades, disponibilidade ou outros dados existentes.
+- Não apresentar o mesmo produto repetido em diferentes categorias.
+- Garantir que a navegação entre categorias e subcategorias é clara e funcional.
+
+PRESERVAÇÃO DO CATÁLOGO E DA LOJA
+
+- Não apagar nem substituir o catálogo existente.
+- Preservar todos os produtos já cadastrados, incluindo o catálogo com mais de 1.110 produtos referido no projeto.
+- Analisar primeiro a estrutura atual e reorganizar apenas o que for necessário.
+- Não alterar páginas, secções ou funcionalidades que não sejam necessárias para a organização do catálogo.
+- Manter a identidade visual e a estrutura geral da loja atual.
+- Não introduzir dados fictícios nem preencher lacunas com suposições.
+
+======================================================================
+PARTE II — REFINAMENTO VISUAL CIRÚRGICO
+======================================================================
+
+OBJETIVO ÚNICO
+Melhorar a percepção visual do visitante através do enquadramento dos elementos, espaçamentos, alinhamentos, proporções, organização e tratamento das formas geométricas.
+
+O site deve transmitir confiança, credibilidade, responsabilidade, estabilidade e profissionalismo de uma farmácia reconhecida.
+
+1. O QUE DEVE SER MELHORADO
+
+- Aperfeiçoar os espaçamentos horizontais e verticais.
+- Corrigir pequenos desalinhamentos entre elementos.
+- Melhorar o enquadramento dos textos, botões, ícones e cartões.
+- Refinar as margens e o preenchimento interno dos componentes.
+- Melhorar as proporções e a distribuição visual dos elementos.
+- Refinar os cantos, bordas, contornos e raios de curvatura.
+- Melhorar a geometria das formas decorativas já existentes.
+- Organizar curvas, linhas, círculos e elementos geométricos para obter maior equilíbrio visual.
+- Eliminar irregularidades visuais, sobreposições desnecessárias e espaçamentos inconsistentes.
+- Melhorar a hierarquia visual e a consistência entre os componentes.
+
+2. ESTILO VISUAL PRETENDIDO
+
+Adota uma linguagem visual corporativa, minimalista, contemporânea e institucional.
+
+As formas geométricas devem ser discretas, elegantes, equilibradas e funcionalmente justificadas.
+
+Evita exageros decorativos, formas aleatórias, efeitos artificiais, sombras excessivas, gradientes desnecessários e elementos que pareçam produzidos automaticamente por inteligência artificial.
+
+O resultado deve parecer o trabalho de um designer profissional experiente em interfaces de marcas internacionais do setor farmacêutico.
+
+3. REGRAS ABSOLUTAS — NÃO ALTERAR
+
+É EXPRESSAMENTE PROIBIDO:
+
+- Alterar qualquer texto ou informação existente, exceto a organização visual das categorias e subcategorias conforme a Parte I.
+- Modificar o nome JOYFARMA.
+- Alterar títulos, subtítulos ou descrições existentes.
+- Alterar as cores existentes.
+- Substituir fotografias ou imagens.
+- Adicionar ou remover elementos visuais ou funcionais, salvo a criação das subcategorias estritamente necessárias e autorizadas na Parte I.
+- Alterar ícones ou os seus significados.
+- Modificar botões, nomes, funções ou destinos.
+- Alterar menus ou navegação, exceto os ajustes indispensáveis para apresentar as 16 categorias e respetivas subcategorias.
+- Modificar funcionalidades ou comportamentos.
+- Alterar a estrutura ou organização das páginas, salvo a organização do catálogo autorizada na Parte I.
+- Criar novas secções não solicitadas.
+- Remover secções existentes.
+- Alterar informações comerciais ou institucionais.
+- Modificar a identidade visual original.
+
+4. RESPONSIVIDADE
+
+Preserva integralmente a experiência em dispositivos móveis, tablets e computadores.
+
+O refinamento dos espaçamentos, proporções e formas deve adaptar-se corretamente a cada dimensão de ecrã, sem cortes, sobreposições ou perda de legibilidade.
+
+A organização das categorias e subcategorias também deve permanecer clara, acessível e funcional em todos os dispositivos.
+
+======================================================================
+PARTE III — EXECUÇÃO, CONTROLO E VERIFICAÇÃO
+======================================================================
+
+1. Antes de executar, analisa a estrutura atual da loja, o catálogo completo, as categorias existentes, as páginas e os componentes visuais.
+2. Preserva os produtos e os dados originais. Não faças uma reconstrução nem uma migração destrutiva.
+3. Executa a organização do catálogo de acordo com a Parte I.
+4. Executa o refinamento visual de acordo com a Parte II.
+5. Não alteres qualquer outro aspeto do projeto.
+6. Verifica se existem exatamente 16 categorias principais e se estão na ordem indicada.
+7. Verifica se todos os produtos existentes foram preservados e classificados sem duplicações.
+8. Verifica se os nomes dos produtos, imagens, preços, referências, quantidades e restantes dados originais continuam intactos.
+9. Verifica se os botões, menus, ligações, pesquisa, navegação e funcionalidades continuam a funcionar como antes.
+10. Verifica a apresentação em dispositivos móveis, tablets e computadores.
+11. Não declares uma verificação concluída se não tiveres efetivamente realizado essa verificação.
+
+RELATÓRIO FINAL OBRIGATÓRIO
+
+No final, apresenta um relatório objetivo com:
+
+- Confirmação das 16 categorias principais, na ordem definida.
+- Subcategorias criadas ou preservadas.
+- Número de produtos analisados e organizados, apenas se efetivamente contabilizado.
+- Produtos que ficaram por classificar e motivo, caso existam.
+- Confirmação de que não foram inventados nem duplicados produtos.
+- Alterações visuais realizadas, limitadas ao refinamento autorizado.
+- Verificações funcionais e de responsividade efetivamente realizadas.
+- Qualquer problema encontrado que ainda necessite de validação.
+
+======================================================================
+INSTRUÇÃO FINAL — PRIORIDADE ABSOLUTA
+======================================================================
+
+Não reconstruas o site. Não cries outro design. Não reinventes a JOYFARMA.
+
+Trabalha exclusivamente sobre o projeto existente.
+
+A tarefa é organizar os produtos reais nas 16 categorias principais definidas e melhorar a qualidade da apresentação visual através de espaçamentos, alinhamentos, enquadramento, proporções e formas geométricas.
+
+Preserva a identidade, as informações, os produtos, as imagens, as cores e as funcionalidades originais.
+
+Muda apenas o que está expressamente autorizado neste prompt. Não faças alterações por iniciativa própria.
+
+Executa com precisão e verifica o resultado antes de concluir.
